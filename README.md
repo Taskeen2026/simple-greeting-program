@@ -26,6 +26,4 @@ Variables
 
 Input Function
 
-Print Function
 
-String Data Type
